@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/tsushama/DSAchallenge/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/tsushama/DSAchallenge/tree/master/0628-maximum-product-of-three-numbers) |
 | [0721-accounts-merge](https://github.com/tsushama/DSAchallenge/tree/master/0721-accounts-merge) |
+| [0724-find-pivot-index](https://github.com/tsushama/DSAchallenge/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/tsushama/DSAchallenge/tree/master/0733-flood-fill) |
 | [0827-making-a-large-island](https://github.com/tsushama/DSAchallenge/tree/master/0827-making-a-large-island) |
 | [0875-koko-eating-bananas](https://github.com/tsushama/DSAchallenge/tree/master/0875-koko-eating-bananas) |
@@ -576,6 +577,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/tsushama/DSAchallenge/tree/master/0724-find-pivot-index) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/tsushama/DSAchallenge/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2256-minimum-average-difference](https://github.com/tsushama/DSAchallenge/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/tsushama/DSAchallenge/tree/master/3364-minimum-positive-sum-subarray) |
