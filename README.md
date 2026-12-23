@@ -452,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/tsushama/DSAchallenge/tree/master/0090-subsets-ii) |
+| [0338-counting-bits](https://github.com/tsushama/DSAchallenge/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/tsushama/DSAchallenge/tree/master/0389-find-the-difference) |
 | [1386-cinema-seat-allocation](https://github.com/tsushama/DSAchallenge/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/tsushama/DSAchallenge/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -492,6 +493,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/tsushama/DSAchallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/tsushama/DSAchallenge/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/tsushama/DSAchallenge/tree/master/0152-maximum-product-subarray) |
+| [0338-counting-bits](https://github.com/tsushama/DSAchallenge/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/tsushama/DSAchallenge/tree/master/0392-is-subsequence) |
 | [0542-01-matrix](https://github.com/tsushama/DSAchallenge/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/tsushama/DSAchallenge/tree/master/0678-valid-parenthesis-string) |
