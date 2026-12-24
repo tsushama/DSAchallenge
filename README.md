@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/tsushama/DSAchallenge/tree/master/0200-number-of-islands) |
 | [0229-majority-element-ii](https://github.com/tsushama/DSAchallenge/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/tsushama/DSAchallenge/tree/master/0283-move-zeroes) |
+| [0334-increasing-triplet-subsequence](https://github.com/tsushama/DSAchallenge/tree/master/0334-increasing-triplet-subsequence) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/tsushama/DSAchallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/tsushama/DSAchallenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0542-01-matrix](https://github.com/tsushama/DSAchallenge/tree/master/0542-01-matrix) |
@@ -400,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/tsushama/DSAchallenge/tree/master/0011-container-with-most-water) |
+| [0334-increasing-triplet-subsequence](https://github.com/tsushama/DSAchallenge/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/tsushama/DSAchallenge/tree/master/0605-can-place-flowers) |
 | [0678-valid-parenthesis-string](https://github.com/tsushama/DSAchallenge/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/tsushama/DSAchallenge/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -701,4 +703,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/tsushama/DSAchallenge/tree/master/0319-bulb-switcher) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/tsushama/DSAchallenge/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
