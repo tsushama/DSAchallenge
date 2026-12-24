@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/tsushama/DSAchallenge/tree/master/0152-maximum-product-subarray) |
 | [0200-number-of-islands](https://github.com/tsushama/DSAchallenge/tree/master/0200-number-of-islands) |
 | [0229-majority-element-ii](https://github.com/tsushama/DSAchallenge/tree/master/0229-majority-element-ii) |
+| [0238-product-of-array-except-self](https://github.com/tsushama/DSAchallenge/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/tsushama/DSAchallenge/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/tsushama/DSAchallenge/tree/master/0334-increasing-triplet-subsequence) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/tsushama/DSAchallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -617,6 +618,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/tsushama/DSAchallenge/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/tsushama/DSAchallenge/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/tsushama/DSAchallenge/tree/master/1004-max-consecutive-ones-iii) |
 | [1732-find-the-highest-altitude](https://github.com/tsushama/DSAchallenge/tree/master/1732-find-the-highest-altitude) |
