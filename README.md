@@ -229,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/tsushama/DSAchallenge/tree/master/0098-validate-binary-search-tree) |
+| [0872-leaf-similar-trees](https://github.com/tsushama/DSAchallenge/tree/master/0872-leaf-similar-trees) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/tsushama/DSAchallenge/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Depth-First Search
 |  |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/tsushama/DSAchallenge/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/tsushama/DSAchallenge/tree/master/0802-find-eventual-safe-states) |
 | [0827-making-a-large-island](https://github.com/tsushama/DSAchallenge/tree/master/0827-making-a-large-island) |
+| [0872-leaf-similar-trees](https://github.com/tsushama/DSAchallenge/tree/master/0872-leaf-similar-trees) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/tsushama/DSAchallenge/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1020-number-of-enclaves](https://github.com/tsushama/DSAchallenge/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/tsushama/DSAchallenge/tree/master/1254-number-of-closed-islands) |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/tsushama/DSAchallenge/tree/master/0098-validate-binary-search-tree) |
+| [0872-leaf-similar-trees](https://github.com/tsushama/DSAchallenge/tree/master/0872-leaf-similar-trees) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/tsushama/DSAchallenge/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Hash Table
 |  |
