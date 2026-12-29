@@ -729,4 +729,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/tsushama/DSAchallenge/tree/master/0334-increasing-triplet-subsequence) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/tsushama/DSAchallenge/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
